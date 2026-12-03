@@ -9,7 +9,7 @@ tracking_id: #
 
 footer: yes
 footer_url: "https://emmabouttidagostini.github.io"
-footer_text: "Emma Bonutti D'Agostini, PhD Candidate in Sociology<br>Last update: November 2026."
+footer_text: "Emma Bonutti D'Agostini, PhD Candidate in Sociology<br>Last update: December 2026."
 
 sass:
     style: compressed
@@ -21,7 +21,7 @@ nav:
  - name: "Working Projects"
    link: "/projects"
  - name: "CV"
-   link: "BONUTTI D'AGOSTINI-CV-2026.11.pdf"
+   link: "BONUTTI D'AGOSTINI-CV-2026.12.pdf"
  - name: "Teaching"
    link: "/teaching"
  - name: "Resources"
